@@ -378,3 +378,4 @@
 # The future depends on what you do today. - Mahatma Gandhi
 # It always seems impossible until it’s done. - Nelson Mandela
 # The future depends on what you do today. - Mahatma Gandhi
+# Perfection is the enemy of progress. - Winston Churchill
