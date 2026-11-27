@@ -382,3 +382,4 @@
 # It always seems impossible until it’s done. - Nelson Mandela
 # Done is better than perfect. - Sheryl Sandberg
 # Action is the foundational key to all success. - Pablo Picasso
+# Small deeds done are better than great deeds planned. - Peter Marshall
