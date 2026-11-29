@@ -385,3 +385,4 @@
 # Small deeds done are better than great deeds planned. - Peter Marshall
 # You miss 100% of the shots you don’t take. - Wayne Gretzky
 # Success is the sum of small efforts, repeated day in and day out. - Robert Collier
+# Action is the foundational key to all success. - Pablo Picasso
