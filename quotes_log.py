@@ -388,3 +388,4 @@
 # Action is the foundational key to all success. - Pablo Picasso
 # The man who moves a mountain begins by carrying away small stones. - Confucius
 # Small deeds done are better than great deeds planned. - Peter Marshall
+# Action is the foundational key to all success. - Pablo Picasso
