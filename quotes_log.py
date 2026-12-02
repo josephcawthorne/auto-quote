@@ -387,3 +387,4 @@
 # Success is the sum of small efforts, repeated day in and day out. - Robert Collier
 # Action is the foundational key to all success. - Pablo Picasso
 # The man who moves a mountain begins by carrying away small stones. - Confucius
+# Small deeds done are better than great deeds planned. - Peter Marshall
