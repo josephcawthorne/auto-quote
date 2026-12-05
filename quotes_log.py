@@ -391,3 +391,4 @@
 # Action is the foundational key to all success. - Pablo Picasso
 # Motivation gets you going, but discipline keeps you growing. - John C. Maxwell
 # Whether you think you can or you think you can’t, you’re right. - Henry Ford
+# The only way to do great work is to love what you do. - Steve Jobs
