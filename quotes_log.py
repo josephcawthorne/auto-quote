@@ -393,3 +393,4 @@
 # Whether you think you can or you think you can’t, you’re right. - Henry Ford
 # The only way to do great work is to love what you do. - Steve Jobs
 # What we repeatedly do, we become. - Aristotle (paraphrased)
+# Perfection is the enemy of progress. - Winston Churchill
