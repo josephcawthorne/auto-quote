@@ -395,3 +395,4 @@
 # What we repeatedly do, we become. - Aristotle (paraphrased)
 # Perfection is the enemy of progress. - Winston Churchill
 # The man who moves a mountain begins by carrying away small stones. - Confucius
+# The only way to do great work is to love what you do. - Steve Jobs
