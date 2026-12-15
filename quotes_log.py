@@ -399,3 +399,4 @@
 # Whether you think you can or you think you can’t, you’re right. - Henry Ford
 # The future depends on what you do today. - Mahatma Gandhi
 # Great things are done by a series of small things brought together. - Vincent van Gogh
+# What we repeatedly do, we become. - Aristotle (paraphrased)
