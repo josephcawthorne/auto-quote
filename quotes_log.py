@@ -402,3 +402,4 @@
 # What we repeatedly do, we become. - Aristotle (paraphrased)
 # You miss 100% of the shots you don’t take. - Wayne Gretzky
 # Small deeds done are better than great deeds planned. - Peter Marshall
+# Action is the foundational key to all success. - Pablo Picasso
