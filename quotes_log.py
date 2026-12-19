@@ -405,3 +405,4 @@
 # Action is the foundational key to all success. - Pablo Picasso
 # Action is the foundational key to all success. - Pablo Picasso
 # Energy and persistence conquer all things. - Benjamin Franklin
+# Success is the sum of small efforts, repeated day in and day out. - Robert Collier
