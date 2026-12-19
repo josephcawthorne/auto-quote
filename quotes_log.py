@@ -404,3 +404,4 @@
 # Small deeds done are better than great deeds planned. - Peter Marshall
 # Action is the foundational key to all success. - Pablo Picasso
 # Action is the foundational key to all success. - Pablo Picasso
+# Energy and persistence conquer all things. - Benjamin Franklin
