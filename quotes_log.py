@@ -411,3 +411,4 @@
 # Motivation gets you going, but discipline keeps you growing. - John C. Maxwell
 # You miss 100% of the shots you don’t take. - Wayne Gretzky
 # Whether you think you can or you think you can’t, you’re right. - Henry Ford
+# Dream big. Start small. But most of all, start. - Simon Sinek
